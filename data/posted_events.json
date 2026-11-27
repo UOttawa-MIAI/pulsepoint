@@ -1,6 +1,6 @@
 {
-  "lastSyncAt": "2026-11-25T21:30:10.825Z",
-  "totalPosted": 55,
+  "lastSyncAt": "2026-11-27T20:59:12.908Z",
+  "totalPosted": 56,
   "postedEvents": {
     "selected-areas-cryptography-conference-2026": {
       "id": "selected-areas-cryptography-conference-2026",
@@ -331,6 +331,12 @@
       "title": "uOttaHack Hackathon",
       "postedAt": "2026-11-25T21:30:10.825Z",
       "eventUrl": "https://www.uottawa.ca/faculty-engineering/events-all/uottahack-hackathon"
+    },
+    "employer-connect-series-pomerleau": {
+      "id": "employer-connect-series-pomerleau",
+      "title": "Employer Connect Series with Pomerleau",
+      "postedAt": "2026-11-27T20:59:12.908Z",
+      "eventUrl": "https://www.uottawa.ca/faculty-engineering/events-all/employer-connect-series-pomerleau"
     }
   }
 }
