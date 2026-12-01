@@ -1,6 +1,6 @@
 {
-  "lastSyncAt": "2026-11-27T20:59:12.908Z",
-  "totalPosted": 56,
+  "lastSyncAt": "2026-12-01T01:41:09.022Z",
+  "totalPosted": 57,
   "postedEvents": {
     "selected-areas-cryptography-conference-2026": {
       "id": "selected-areas-cryptography-conference-2026",
@@ -337,6 +337,12 @@
       "title": "Employer Connect Series with Pomerleau",
       "postedAt": "2026-11-27T20:59:12.908Z",
       "eventUrl": "https://www.uottawa.ca/faculty-engineering/events-all/employer-connect-series-pomerleau"
+    },
+    "employer-connect-series-amazon": {
+      "id": "employer-connect-series-amazon",
+      "title": "Employer Connect Series with Amazon",
+      "postedAt": "2026-12-01T01:41:09.022Z",
+      "eventUrl": "https://www.uottawa.ca/faculty-engineering/events-all/employer-connect-series-amazon"
     }
   }
 }
