@@ -1,6 +1,6 @@
 {
-  "lastSyncAt": "2026-12-16T16:58:32.655Z",
-  "totalPosted": 58,
+  "lastSyncAt": "2026-12-17T21:56:33.792Z",
+  "totalPosted": 59,
   "postedEvents": {
     "selected-areas-cryptography-conference-2026": {
       "id": "selected-areas-cryptography-conference-2026",
@@ -349,6 +349,12 @@
       "title": "IEEE Women in Engineering Wine and Cheese",
       "postedAt": "2026-12-16T16:58:32.655Z",
       "eventUrl": "https://www.uottawa.ca/faculty-engineering/events-all/ieee-women-engineering-wine-cheese"
+    },
+    "employer-connect-series-amrize-canada": {
+      "id": "employer-connect-series-amrize-canada",
+      "title": "Employer Connect Series with Amrize Canada",
+      "postedAt": "2026-12-17T21:56:33.792Z",
+      "eventUrl": "https://www.uottawa.ca/faculty-engineering/events-all/employer-connect-series-amrize-canada"
     }
   }
 }
